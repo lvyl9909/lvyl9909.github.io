@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 148" fill="none" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs><linearGradient id="base" x2="1" y2="1"><stop stop-color="#f1f6ff"/><stop offset="1" stop-color="#dceaff"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="url(#base)"/>
+<g stroke-linecap="round">
+<path d="M-8 36 C41 -14 50 140 88 97 S134 -8 163 39 S218 149 247 91" stroke="#326adb" opacity=".68" stroke-width="1.6"/>
+<path d="M-8 39.5 C41 -7 50 137 88 95 S134 -3 163 42 S218 144 247 89" stroke="#5289ed" opacity=".68" stroke-width="0.8"/>
+<path d="M-8 43 C41 0 50 134 88 93 S134 2 163 45 S218 139 247 87" stroke="#1749bc" opacity=".68" stroke-width="0.8"/>
+<path d="M-8 46.5 C41 7 50 131 88 91 S134 7 163 48 S218 134 247 85" stroke="#75b0fe" opacity=".68" stroke-width="0.8"/>
+<path d="M-8 50 C41 14 50 128 88 89 S134 12 163 51 S218 129 247 83" stroke="#326adb" opacity=".68" stroke-width="0.8"/>
+<path d="M-8 53.5 C41 21 50 125 88 87 S134 17 163 54 S218 124 247 81" stroke="#5289ed" opacity=".68" stroke-width="1.6"/>
+<path d="M-8 57 C41 28 50 122 88 85 S134 22 163 57 S218 119 247 79" stroke="#1749bc" opacity=".68" stroke-width="0.8"/>
+<path d="M-8 60.5 C41 35 50 119 88 83 S134 27 163 60 S218 114 247 77" stroke="#75b0fe" opacity=".68" stroke-width="0.8"/>
+<path d="M-8 64 C41 42 50 116 88 81 S134 32 163 63 S218 109 247 75" stroke="#326adb" opacity=".68" stroke-width="0.8"/>
+<path d="M-8 67.5 C41 49 50 113 88 79 S134 37 163 66 S218 104 247 73" stroke="#5289ed" opacity=".68" stroke-width="0.8"/>
+<path d="M-8 71 C41 56 50 110 88 77 S134 42 163 69 S218 99 247 71" stroke="#1749bc" opacity=".68" stroke-width="1.6"/>
+<path d="M-8 74.5 C41 63 50 107 88 75 S134 47 163 72 S218 94 247 69" stroke="#75b0fe" opacity=".68" stroke-width="0.8"/>
+<path d="M-8 78 C41 70 50 104 88 73 S134 52 163 75 S218 89 247 67" stroke="#326adb" opacity=".68" stroke-width="0.8"/>
+<path d="M-8 81.5 C41 77 50 101 88 71 S134 57 163 78 S218 84 247 65" stroke="#5289ed" opacity=".68" stroke-width="0.8"/>
+<path d="M-8 85 C41 84 50 98 88 69 S134 62 163 81 S218 79 247 63" stroke="#1749bc" opacity=".68" stroke-width="0.8"/>
+<path d="M-8 88.5 C41 91 50 95 88 67 S134 67 163 84 S218 74 247 61" stroke="#75b0fe" opacity=".68" stroke-width="1.6"/>
+<path d="M-8 92 C41 98 50 92 88 65 S134 72 163 87 S218 69 247 59" stroke="#326adb" opacity=".68" stroke-width="0.8"/>
+<path d="M-8 95.5 C41 105 50 89 88 63 S134 77 163 90 S218 64 247 57" stroke="#5289ed" opacity=".68" stroke-width="0.8"/>
+<path d="M-8 99 C41 112 50 86 88 61 S134 82 163 93 S218 59 247 55" stroke="#1749bc" opacity=".68" stroke-width="0.8"/>
+<path d="M-8 102.5 C41 119 50 83 88 59 S134 87 163 96 S218 54 247 53" stroke="#75b0fe" opacity=".68" stroke-width="0.8"/>
+<path d="M-8 106 C41 126 50 80 88 57 S134 92 163 99 S218 49 247 51" stroke="#326adb" opacity=".68" stroke-width="1.6"/>
+<path d="M-8 109.5 C41 133 50 77 88 55 S134 97 163 102 S218 44 247 49" stroke="#5289ed" opacity=".68" stroke-width="0.8"/>
+<path d="M-8 113 C41 140 50 74 88 53 S134 102 163 105 S218 39 247 47" stroke="#1749bc" opacity=".68" stroke-width="0.8"/>
+<path d="M-8 116.5 C41 147 50 71 88 51 S134 107 163 108 S218 34 247 45" stroke="#75b0fe" opacity=".68" stroke-width="0.8"/>
+</g>
+<g fill="#2864d4" stroke="#f2f6ff" stroke-width="1.6">
+<circle cx="32" cy="49" r="3"/>
+<circle cx="63" cy="84" r="4"/>
+<circle cx="83" cy="94" r="5"/>
+<circle cx="103" cy="72" r="3"/>
+<circle cx="123" cy="47" r="4"/>
+<circle cx="145" cy="39" r="5"/>
+<circle cx="174" cy="70" r="3"/>
+<circle cx="192" cy="94" r="4"/>
+<circle cx="207" cy="87" r="5"/></g>
+</svg>
