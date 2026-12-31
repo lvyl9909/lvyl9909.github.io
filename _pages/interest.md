@@ -41,7 +41,7 @@ nav_order: 5
   </div>
   <div class="atlas-bottom">
     <div id="themes" role="group" aria-label="按主题筛选"></div>
-    <a class="studio-return" href="/studio/#research">3D profile <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="studio-return" href="/#research">3D profile <svg aria-hidden="true"><use href="#arrow"/></svg></a>
     <button id="browse" aria-expanded="false" aria-controls="directory"><svg viewBox="0 0 24 24"><path d="M3 5h2m3 0h13M3 12h2m3 0h13M3 19h2m3 0h13"/></svg>目录</button>
   </div>
   <div id="directory" hidden></div>

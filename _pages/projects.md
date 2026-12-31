@@ -10,11 +10,11 @@ nav_order: 2
 <section class="block">
   <h2>PhD research</h2>
   <article class="listing">
-    <h3><a href="/#remoe">ReMoE: An Interpretable Mixture-of-Experts Framework for Human Mobility Recovery Forecasting Across Disasters <svg aria-hidden="true"><use href="#external"/></svg></a></h3>
+    <h3><a href="/academic/#remoe">ReMoE: An Interpretable Mixture-of-Experts Framework for Human Mobility Recovery Forecasting Across Disasters <svg aria-hidden="true"><use href="#external"/></svg></a></h3>
     <p>ReMoE combines recovery patterns from multiple experts and adjusts the forecast using predicted hazard conditions.</p>
   </article>
   <article class="listing">
-    <h3><a href="/#flair">FLAIR: An LLM-integrated multi-layer framework for fine-grained activity type inference in human trajectory data <svg aria-hidden="true"><use href="#external"/></svg></a></h3>
+    <h3><a href="/academic/#flair">FLAIR: An LLM-integrated multi-layer framework for fine-grained activity type inference in human trajectory data <svg aria-hidden="true"><use href="#external"/></svg></a></h3>
     <p>FLAIR uses trip timing, nearby places and travel history to identify activities in three stages.</p>
   </article>
 </section>
