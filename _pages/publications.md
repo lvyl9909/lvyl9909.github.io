@@ -1,28 +1,21 @@
 ---
-layout: page
-permalink: /publications/
+layout: profile
 title: Publications
-description: 
-years: []
+permalink: /publications/
+description: Papers, manuscripts and registered software by Yilin Lyu.
 nav: true
 nav_order: 4
 ---
-
-<p class="text-secondary">
-    Hoping both my publication list and hair keep growing
-</p>
-
-### Journal Articles
-<div class="publications" id="publications-journal">
-{% bibliography -f publications -q @article %}
-</div>
-
-### Conference Articles
-<div class="publications" id="publications-conference">
-{% bibliography -f publications -q @inproceedings %}
-</div>
-
-### Patents
-<div class="publications" id="publications-patent">
-{% bibliography -f publications -q @misc %}
-</div>
+<h1 class="page-title">Publications</h1>
+<section class="block">
+  <h2>Journal articles and manuscripts</h2>
+  {% bibliography -f publications -q @article %}
+</section>
+<section class="block">
+  <h2>Conference papers and submissions</h2>
+  {% bibliography -f publications -q @inproceedings %}
+</section>
+<section class="block">
+  <h2>Software copyrights</h2>
+  {% bibliography -f publications -q @misc %}
+</section>
