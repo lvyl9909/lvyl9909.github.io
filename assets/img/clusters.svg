@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 148" fill="none" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs><linearGradient id="base" x2="1" y2="1"><stop stop-color="#f0faf7"/><stop offset="1" stop-color="#d7f0eb"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="url(#base)"/>
+<g><g transform="translate(58 54)" stroke="#20877c" fill="#20877c"><circle r="39" fill-opacity=".06" stroke-dasharray="2 3" stroke-opacity=".5"/>
+<path d="M0 0L8 0" stroke-opacity=".4"/><circle cx="8" cy="0" r="1.3" opacity=".8"/>
+<path d="M0 0L-8 8" stroke-opacity=".4"/><circle cx="-8" cy="8" r="2.3" opacity=".8"/>
+<path d="M0 0L1 -14" stroke-opacity=".4"/><circle cx="1" cy="-14" r="3.3" opacity=".8"/>
+<path d="M0 0L10 13" stroke-opacity=".4"/><circle cx="10" cy="13" r="1.3" opacity=".8"/>
+<path d="M0 0L-18 -3" stroke-opacity=".4"/><circle cx="-18" cy="-3" r="2.3" opacity=".8"/>
+<path d="M0 0L17 -11" stroke-opacity=".4"/><circle cx="17" cy="-11" r="3.3" opacity=".8"/>
+<path d="M0 0L-5 20" stroke-opacity=".4"/><circle cx="-5" cy="20" r="1.3" opacity=".8"/>
+<path d="M0 0L-10 -20" stroke-opacity=".4"/><circle cx="-10" cy="-20" r="2.3" opacity=".8"/>
+<path d="M0 0L23 8" stroke-opacity=".4"/><circle cx="23" cy="8" r="3.3" opacity=".8"/>
+<path d="M0 0L-23 10" stroke-opacity=".4"/><circle cx="-23" cy="10" r="1.3" opacity=".8"/>
+<path d="M0 0L11 -24" stroke-opacity=".4"/><circle cx="11" cy="-24" r="2.3" opacity=".8"/>
+<path d="M0 0L8 26" stroke-opacity=".4"/><circle cx="8" cy="26" r="3.3" opacity=".8"/>
+<path d="M0 0L-25 -14" stroke-opacity=".4"/><circle cx="-25" cy="-14" r="1.3" opacity=".8"/>
+<path d="M0 0L29 -6" stroke-opacity=".4"/><circle cx="29" cy="-6" r="2.3" opacity=".8"/>
+<path d="M0 0L-18 25" stroke-opacity=".4"/><circle cx="-18" cy="25" r="3.3" opacity=".8"/>
+<path d="M0 0L-4 -32" stroke-opacity=".4"/><circle cx="-4" cy="-32" r="1.3" opacity=".8"/>
+<path d="M0 0L25 21" stroke-opacity=".4"/><circle cx="25" cy="21" r="2.3" opacity=".8"/>
+<path d="M0 0L-34 1" stroke-opacity=".4"/><circle cx="-34" cy="1" r="3.3" opacity=".8"/>
+<circle r="5" stroke="white" stroke-width="2"/></g>
+<g transform="translate(114 92)" stroke="#298d9a" fill="#298d9a"><circle r="39" fill-opacity=".06" stroke-dasharray="2 3" stroke-opacity=".5"/>
+<path d="M0 0L8 0" stroke-opacity=".4"/><circle cx="8" cy="0" r="1.3" opacity=".8"/>
+<path d="M0 0L-8 8" stroke-opacity=".4"/><circle cx="-8" cy="8" r="2.3" opacity=".8"/>
+<path d="M0 0L1 -14" stroke-opacity=".4"/><circle cx="1" cy="-14" r="3.3" opacity=".8"/>
+<path d="M0 0L10 13" stroke-opacity=".4"/><circle cx="10" cy="13" r="1.3" opacity=".8"/>
+<path d="M0 0L-18 -3" stroke-opacity=".4"/><circle cx="-18" cy="-3" r="2.3" opacity=".8"/>
+<path d="M0 0L17 -11" stroke-opacity=".4"/><circle cx="17" cy="-11" r="3.3" opacity=".8"/>
+<path d="M0 0L-5 20" stroke-opacity=".4"/><circle cx="-5" cy="20" r="1.3" opacity=".8"/>
+<path d="M0 0L-10 -20" stroke-opacity=".4"/><circle cx="-10" cy="-20" r="2.3" opacity=".8"/>
+<path d="M0 0L23 8" stroke-opacity=".4"/><circle cx="23" cy="8" r="3.3" opacity=".8"/>
+<path d="M0 0L-23 10" stroke-opacity=".4"/><circle cx="-23" cy="10" r="1.3" opacity=".8"/>
+<path d="M0 0L11 -24" stroke-opacity=".4"/><circle cx="11" cy="-24" r="2.3" opacity=".8"/>
+<path d="M0 0L8 26" stroke-opacity=".4"/><circle cx="8" cy="26" r="3.3" opacity=".8"/>
+<path d="M0 0L-25 -14" stroke-opacity=".4"/><circle cx="-25" cy="-14" r="1.3" opacity=".8"/>
+<path d="M0 0L29 -6" stroke-opacity=".4"/><circle cx="29" cy="-6" r="2.3" opacity=".8"/>
+<path d="M0 0L-18 25" stroke-opacity=".4"/><circle cx="-18" cy="25" r="3.3" opacity=".8"/>
+<path d="M0 0L-4 -32" stroke-opacity=".4"/><circle cx="-4" cy="-32" r="1.3" opacity=".8"/>
+<path d="M0 0L25 21" stroke-opacity=".4"/><circle cx="25" cy="21" r="2.3" opacity=".8"/>
+<path d="M0 0L-34 1" stroke-opacity=".4"/><circle cx="-34" cy="1" r="3.3" opacity=".8"/>
+<circle r="5" stroke="white" stroke-width="2"/></g>
+<g transform="translate(178 57)" stroke="#0e626f" fill="#0e626f"><circle r="39" fill-opacity=".06" stroke-dasharray="2 3" stroke-opacity=".5"/>
+<path d="M0 0L8 0" stroke-opacity=".4"/><circle cx="8" cy="0" r="1.3" opacity=".8"/>
+<path d="M0 0L-8 8" stroke-opacity=".4"/><circle cx="-8" cy="8" r="2.3" opacity=".8"/>
+<path d="M0 0L1 -14" stroke-opacity=".4"/><circle cx="1" cy="-14" r="3.3" opacity=".8"/>
+<path d="M0 0L10 13" stroke-opacity=".4"/><circle cx="10" cy="13" r="1.3" opacity=".8"/>
+<path d="M0 0L-18 -3" stroke-opacity=".4"/><circle cx="-18" cy="-3" r="2.3" opacity=".8"/>
+<path d="M0 0L17 -11" stroke-opacity=".4"/><circle cx="17" cy="-11" r="3.3" opacity=".8"/>
+<path d="M0 0L-5 20" stroke-opacity=".4"/><circle cx="-5" cy="20" r="1.3" opacity=".8"/>
+<path d="M0 0L-10 -20" stroke-opacity=".4"/><circle cx="-10" cy="-20" r="2.3" opacity=".8"/>
+<path d="M0 0L23 8" stroke-opacity=".4"/><circle cx="23" cy="8" r="3.3" opacity=".8"/>
+<path d="M0 0L-23 10" stroke-opacity=".4"/><circle cx="-23" cy="10" r="1.3" opacity=".8"/>
+<path d="M0 0L11 -24" stroke-opacity=".4"/><circle cx="11" cy="-24" r="2.3" opacity=".8"/>
+<path d="M0 0L8 26" stroke-opacity=".4"/><circle cx="8" cy="26" r="3.3" opacity=".8"/>
+<path d="M0 0L-25 -14" stroke-opacity=".4"/><circle cx="-25" cy="-14" r="1.3" opacity=".8"/>
+<path d="M0 0L29 -6" stroke-opacity=".4"/><circle cx="29" cy="-6" r="2.3" opacity=".8"/>
+<path d="M0 0L-18 25" stroke-opacity=".4"/><circle cx="-18" cy="25" r="3.3" opacity=".8"/>
+<path d="M0 0L-4 -32" stroke-opacity=".4"/><circle cx="-4" cy="-32" r="1.3" opacity=".8"/>
+<path d="M0 0L25 21" stroke-opacity=".4"/><circle cx="25" cy="21" r="2.3" opacity=".8"/>
+<path d="M0 0L-34 1" stroke-opacity=".4"/><circle cx="-34" cy="1" r="3.3" opacity=".8"/>
+<circle r="5" stroke="white" stroke-width="2"/></g>
+<g transform="translate(194 103)" stroke="#53ab92" fill="#53ab92"><circle r="25" fill-opacity=".06" stroke-dasharray="2 3" stroke-opacity=".5"/>
+<path d="M0 0L7 0" stroke-opacity=".4"/><circle cx="7" cy="0" r="1.3" opacity=".8"/>
+<path d="M0 0L-7 6" stroke-opacity=".4"/><circle cx="-7" cy="6" r="2.3" opacity=".8"/>
+<path d="M0 0L1 -11" stroke-opacity=".4"/><circle cx="1" cy="-11" r="3.3" opacity=".8"/>
+<path d="M0 0L8 10" stroke-opacity=".4"/><circle cx="8" cy="10" r="1.3" opacity=".8"/>
+<path d="M0 0L-14 -3" stroke-opacity=".4"/><circle cx="-14" cy="-3" r="2.3" opacity=".8"/>
+<path d="M0 0L13 -9" stroke-opacity=".4"/><circle cx="13" cy="-9" r="3.3" opacity=".8"/>
+<path d="M0 0L-4 17" stroke-opacity=".4"/><circle cx="-4" cy="17" r="1.3" opacity=".8"/>
+<path d="M0 0L-8 -16" stroke-opacity=".4"/><circle cx="-8" cy="-16" r="2.3" opacity=".8"/>
+<path d="M0 0L18 7" stroke-opacity=".4"/><circle cx="18" cy="7" r="3.3" opacity=".8"/>
+<circle r="5" stroke="white" stroke-width="2"/></g></g><path d="M58 54 114 92 178 57 194 103" stroke-width="1.5" stroke="#196c6a" stroke-dasharray="4 3"/>
+</svg>

@@ -3,8 +3,7 @@ layout: page
 permalink: /projects/snn
 title: Dropout in Spiking Neural Networks for Overfitting
 description: >
-  SNNs often struggle with overfitting and generalization issues. 
-  This study investigates the effectiveness of various dropout techniques to address them。
+  We investigated how different dropout techniques affect overfitting in spiking neural networks.
 nav: false
 importance: 3
 is_index: true

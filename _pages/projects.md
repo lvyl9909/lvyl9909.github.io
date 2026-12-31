@@ -1,111 +1,35 @@
 ---
-layout: page
-title: Projects
+layout: profile
 permalink: /projects/
-description:
+title: Projects
+description: Human mobility, process mining, AI in education and software projects.
 nav: true
 nav_order: 2
 ---
-
-<style>
-  .grid-item { display: none; }
-</style>
-<noscript>
-  <style>
-    .grid-item { display: block; }
-  </style>
-</noscript>
-
-<div class="toggle-container">
-  <label class="toggle-switch">
-    <input type="checkbox" id="toggleSwitch" class="toggle-switch-checkbox">
-    <span class="toggle-switch-label">
-      <span class="toggle-switch-inner"></span>
-      <span class="toggle-switch-switch"></span>
-    </span>
-  </label>
-</div>
-
-<div class="projects grid" id="projectsContainer">
-  {% assign sorted_projects = site.projects | sort: "importance" %}
-  {% for project in sorted_projects %}
-  {% if project.is_index %}
-  <div class="grid-item {{ project.category }}" data-category="{{ project.category }}">
-    {% if project.redirect %}
-    <a href="{{ project.redirect }}" target="_blank">
-    {% else %}
-    <a href="{{ project.url | relative_url }}">
-    {% endif %}
-      <div class="card hoverable">
-        {% if project.img %}
-        <img src="{{ project.img | relative_url }}" alt="project thumbnail">
-        {% endif %}
-        <div class="card-body">
-          <h2 class="card-title">{{ project.title }}</h2>
-          <p class="card-text text-secondary">{{ project.description }}</p>
-        </div>
-      </div>
-    </a>
-  </div>
+<h1 class="page-title">Projects</h1>
+<section class="block">
+  <h2>PhD research</h2>
+  <article class="listing">
+    <h3><a href="/#remoe">ReMoE: An Interpretable Mixture-of-Experts Framework for Human Mobility Recovery Forecasting Across Disasters <svg aria-hidden="true"><use href="#external"/></svg></a></h3>
+    <p>ReMoE combines recovery patterns from multiple experts and adjusts the forecast using predicted hazard conditions.</p>
+  </article>
+  <article class="listing">
+    <h3><a href="/#flair">FLAIR: An LLM-integrated multi-layer framework for fine-grained activity type inference in human trajectory data <svg aria-hidden="true"><use href="#external"/></svg></a></h3>
+    <p>FLAIR uses trip timing, nearby places and travel history to identify activities in three stages.</p>
+  </article>
+</section>
+{% assign categories = "research,development" | split: "," %}
+{% assign projects = site.projects | sort: "importance" %}
+{% for category in categories %}
+<section class="block">
+  <h2>{% if category == 'research' %}MSc research{% else %}Software development{% endif %}</h2>
+  {% for project in projects %}
+  {% if project.is_index and project.category == category %}
+  <article class="listing">
+    <h3><a href="{{ project.redirect | default: project.url }}">{{ project.title }} <svg aria-hidden="true"><use href="#external"/></svg></a></h3>
+    <p>{{ project.description }}</p>
+  </article>
   {% endif %}
   {% endfor %}
-</div>
-
-<div id="paginationContainer" class="mt-3 text-center"></div>
-
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-  const toggleSwitch = document.getElementById("toggleSwitch");
-  const projectsContainer = document.getElementById("projectsContainer");
-  const paginationContainer = document.getElementById("paginationContainer");
-  const itemsPerPage = 3;
-  let currentCategory = "research";
-
-  function displayPage(category, pageNumber) {
-    const projects = Array.from(projectsContainer.querySelectorAll(".grid-item"))
-      .filter(project => project.getAttribute("data-category") === category);
-
-    const totalPages = Math.ceil(projects.length / itemsPerPage) || 1;
-    const start = (pageNumber - 1) * itemsPerPage;
-    const end = start + itemsPerPage;
-
-    Array.from(projectsContainer.querySelectorAll(".grid-item")).forEach(project => {
-      project.style.display = "none";
-    });
-
-    projects.forEach((project, index) => {
-      if (index >= start && index < end) {
-        project.style.display = "block";
-      }
-    });
-
-    renderPagination(totalPages, pageNumber, category);
-
-    if (typeof window.$grid !== "undefined") {
-      window.$grid.masonry("layout");
-    }
-  }
-
-   function renderPagination(totalPages, currentPage, category) {
-    paginationContainer.innerHTML = "";
-    if (totalPages <= 1) return;
-    for (let i = 1; i <= totalPages; i++) {
-      const btn = document.createElement("button");
-      btn.className = "btn btn-sm mx-1 " + (i === currentPage ? "btn-primary" : "btn-outline-secondary");
-      btn.textContent = i;
-      btn.addEventListener("click", () => displayPage(category, i));
-      paginationContainer.appendChild(btn);
-    }
-  }
-
-  toggleSwitch.addEventListener("change", function () {
-    currentCategory = toggleSwitch.checked ? "development" : "research";
-    displayPage(currentCategory, 1);
-  });
-
-  displayPage(currentCategory, 1);
-});
-</script>
-
-
-
+</section>
+{% endfor %}

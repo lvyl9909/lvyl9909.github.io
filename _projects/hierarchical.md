@@ -3,8 +3,7 @@ layout: page
 permalink: /projects/hierarchical
 title: Enhancing Approximate Conformance Checking Accuracy with Hierarchical Clustering Model Behaviour Sampling
 description: >
-  Existing model sampling-based methods for approximate conformance checking lack sufficient accuracy. This study 
-  proposes new hierarchical clustering approaches to improve approximation, achieving results closer to exact values.
+  Hierarchical clustering helps select representative traces for more accurate estimates of process conformance.
 nav: false
 is_index: true
 importance: 1
@@ -12,9 +11,9 @@ category: research
 ---
 
 In recent years, alignment-based method has become the
-de facto standard for conformance checking in computing conformance 
+de facto standard for conformance checking in computing conformance
 diagnostics, as it always returns the most accurate
-deviations, known as optimal-alignment. However, as the complexity 
+deviations, known as optimal-alignment. However, as the complexity
 of the log and model increases, the runtime complexity
 of optimal alignment computation grows exponentially, leading
 to extremely long computation times—sometimes even taking
@@ -36,7 +35,7 @@ Our framework for proposed methods, as illustrated below.
 <div class="w-75 mx-auto d-block">
 <figure class="figure">
   <img src="{{ '/assets/img/research-hierarchical/framework-hierarchical.svg' | relative_url }}"
-  class="figure-img img-fluid rounded" 
+  class="figure-img img-fluid rounded"
   alt="Proposed framework">
   <figcaption class="figure-caption text-center">
     Figure 1: Our framework for proposed approximate conformance checking method

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 148" fill="none" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs><linearGradient id="base" x2="1" y2="1"><stop stop-color="#f6f4ff"/><stop offset="1" stop-color="#eae5ff"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="url(#base)"/>
+<defs><pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 12V0H12" stroke="#8163bd" stroke-width=".8"/></pattern></defs>
+<g transform="translate(120 97) matrix(1 .48 -1 .48 0 0) translate(-42 -42)">
+<rect width="84" height="84" fill="#876fd2" stroke="#6950b3"/><rect width="84" height="84" fill="url(#grid)"/>
+<rect x="0" y="36" width="12" height="12" fill="#6944c1" opacity="0.35"/>
+<rect x="12" y="36" width="12" height="12" fill="#6944c1" opacity="0.43999999999999995"/>
+<rect x="24" y="24" width="12" height="12" fill="#6944c1" opacity="0.53"/>
+<rect x="36" y="12" width="12" height="12" fill="#6944c1" opacity="0.62"/>
+<rect x="48" y="24" width="12" height="12" fill="#6944c1" opacity="0.71"/>
+<rect x="60" y="36" width="12" height="12" fill="#6944c1" opacity="0.7999999999999999"/>
+<rect x="72" y="48" width="12" height="12" fill="#6944c1" opacity="0.89"/></g>
+<g transform="translate(120 74) matrix(1 .48 -1 .48 0 0) translate(-42 -42)">
+<rect width="84" height="84" fill="#b5a3f5" stroke="#6950b3"/><rect width="84" height="84" fill="url(#grid)"/>
+<rect x="0" y="36" width="12" height="12" fill="#6944c1" opacity="0.35"/>
+<rect x="12" y="36" width="12" height="12" fill="#6944c1" opacity="0.43999999999999995"/>
+<rect x="24" y="24" width="12" height="12" fill="#6944c1" opacity="0.53"/>
+<rect x="36" y="12" width="12" height="12" fill="#6944c1" opacity="0.62"/>
+<rect x="48" y="24" width="12" height="12" fill="#6944c1" opacity="0.71"/>
+<rect x="60" y="36" width="12" height="12" fill="#6944c1" opacity="0.7999999999999999"/>
+<rect x="72" y="48" width="12" height="12" fill="#6944c1" opacity="0.89"/></g>
+<g transform="translate(120 51) matrix(1 .48 -1 .48 0 0) translate(-42 -42)">
+<rect width="84" height="84" fill="#ece6ff" stroke="#6950b3"/><rect width="84" height="84" fill="url(#grid)"/>
+<rect x="0" y="36" width="12" height="12" fill="#6944c1" opacity="0.35"/>
+<rect x="12" y="36" width="12" height="12" fill="#6944c1" opacity="0.43999999999999995"/>
+<rect x="24" y="24" width="12" height="12" fill="#6944c1" opacity="0.53"/>
+<rect x="36" y="12" width="12" height="12" fill="#6944c1" opacity="0.62"/>
+<rect x="48" y="24" width="12" height="12" fill="#6944c1" opacity="0.71"/>
+<rect x="60" y="36" width="12" height="12" fill="#6944c1" opacity="0.7999999999999999"/>
+<rect x="72" y="48" width="12" height="12" fill="#6944c1" opacity="0.89"/></g>
+<path d="M36 57v43m168-43v43m-84-9v46" stroke="#5843ba" stroke-dasharray="2 3"/>
+</svg>
