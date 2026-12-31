@@ -1,19 +1,11 @@
 ---
-layout: default
+layout: profile
 ---
-<div class="post">
-
-  <header class="post-header">
-    {% if page.title %}
-      <h1 class="post-title">{{ page.title }}</h1>
-    {% endif %}
-    {% if page.description %}
-      <p class="post-description text-secondary">{{ page.description }}</p>
-    {% endif %}
-  </header>
-
-  <article>
-    {{ content }}
-  </article>
-
-</div>
+<article class="detail">
+  {% if page.category == 'research' or page.category == 'development' %}<a href="/projects/">← Projects</a>{% endif %}
+  <h1 class="page-title">{{ page.title }}</h1>
+  {% if page.team %}<p>{{ page.team }} · {{ page.period }}</p>{% endif %}
+  {% if page.description %}<p class="duties">{{ page.description }}</p>{% endif %}
+  {% if page.redirect %}<p><a href="{{ page.redirect }}">View project ↗</a></p>{% endif %}
+  {{ content }}
+</article>
