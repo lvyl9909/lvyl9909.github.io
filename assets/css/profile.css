@@ -59,9 +59,9 @@ h1 { font-size: clamp(44px, 5vw, 68px); }
 h1 span { display: inline-block; color: var(--muted); font: 400 .48em/1.2 KaiTi, STKaiti, "Kaiti SC", var(--serif); vertical-align: .12em; margin-left: .28em; letter-spacing: .04em; }
 .bio p { margin-top: 17px; font-size: 18px; line-height: 1.63; text-wrap: pretty; }
 .bio a { font-weight: 500; }
-.social { flex-wrap: wrap; gap: 12px 26px; margin-top: 26px; }
+.social { flex-wrap: wrap; gap: 12px 18px; margin-top: 26px; }
 .social a, .links a, .heading a, footer a { gap: .45em; font-size: 15px; font-weight: 600; }
-.social a { color: var(--ink); }
+.social a { color: var(--ink); white-space: nowrap; }
 .social a svg { font-size: 18px; }
 .social a:hover, h3 a:hover { color: var(--blue); text-decoration: none; }
 .block { border-top: 1px solid var(--rule); padding-block: 40px; }
@@ -98,6 +98,9 @@ footer { border-top: 1px solid var(--rule); margin-top: 22px; padding-block: 30p
 footer span:first-child { margin-right: auto; }
 footer a { color: var(--muted); font-size: 14px; font-weight: 500; }
 footer svg { transform: rotate(-90deg); }
+@media (max-width: 1160px) {
+  .social { display: grid; grid-template-columns: repeat(3, max-content); column-gap: 28px; }
+}
 @media (max-width: 1000px) {
   .bar, nav { gap: 20px; }
   .wrap { width: 90%; }
@@ -145,7 +148,7 @@ footer svg { transform: rotate(-90deg); }
   footer span:first-child { flex-basis: 100%; }
 }
 @media (max-width: 380px) {
-  .social { display: grid; grid-template-columns: 1fr 1fr; }
+  .social { grid-template-columns: 1fr max-content; }
 }
 
 .page-title { font-size: clamp(36px, 4.5vw, 52px); padding-block: 52px 32px; }
