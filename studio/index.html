@@ -6,10 +6,17 @@
   <meta name="theme-color" content="#1d1d1e">
   <title>Yilin Lyu · Interactive profile</title>
   <meta name="description" content="Meet Yilin Lyu, a PhD student in computer science studying spatiotemporal data mining, urban computing and explainable AI.">
+  <link rel="canonical" href="https://lyuyilin.space/">
+  <script>
+    // Keep links to research sections shared before the homepage moved.
+    if (['#remoe', '#flair', '#selected'].includes(location.hash)) {
+      location.replace('/academic/' + location.search + location.hash);
+    }
+  </script>
   <link rel="icon" href="/assets/img/favicon.ico">
-  <link rel="preload" href="dm.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="studio.css">
-  <script type="module" src="studio.js"></script>
+  <link rel="preload" href="/studio/dm.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/studio/studio.css">
+  <script type="module" src="/studio/studio.js"></script>
 </head>
 <body>
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -18,7 +25,7 @@
 </svg>
 <div class="viewport">
   <div class="scene">
-    <div class="backup" aria-hidden="true"><img src="Yilin.png" alt=""></div>
+    <div class="backup" aria-hidden="true"><img src="/studio/Yilin.png" alt=""></div>
     <canvas role="img" aria-label="Yilin’s Blender portrait. His eyes follow your pointer and cross when it approaches his nose. Select a sticker to explore."></canvas>
     <div class="targets" aria-label="Portrait stickers" hidden>
       <a href="#papers" aria-label="Published papers"></a>
@@ -63,8 +70,8 @@
       <div class="kicker">Publications</div>
       <h2>Selected papers</h2>
       <div class="papers">
-        <a href="/#remoe">ReMoE · KDD 2027 <svg><use href="#up"/></svg></a>
-        <a href="/#flair">FLAIR · TR Part C 2026 <svg><use href="#up"/></svg></a>
+        <a href="/academic/#remoe">ReMoE · KDD 2027 <svg><use href="#up"/></svg></a>
+        <a href="/academic/#flair">FLAIR · TR Part C 2026 <svg><use href="#up"/></svg></a>
       </div>
       <a class="more" href="/publications/">All publications <svg><use href="#up"/></svg></a>
     </section>
@@ -97,7 +104,7 @@
     <nav aria-label="Profile chapters">
       <a href="#experience">Experience</a><a href="#research">Research</a><a href="#papers">Papers</a><a href="#running">Life</a>
     </nav>
-    <a class="academic" href="/">Academic site <svg><use href="#up"/></svg></a>
+    <a class="academic" href="/academic/">Academic site <svg><use href="#up"/></svg></a>
   </footer>
   <div class="pointer" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4Q2 2 4 3L21 10Q23 11 20 12L13 13L11 21Q10 23 9 20Z"/></svg></div>
 </div>
