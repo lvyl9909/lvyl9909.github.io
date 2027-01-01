@@ -13,6 +13,53 @@
       location.replace('/academic/' + location.search + location.hash);
     }
   </script>
+  <link rel="modulepreload" href="/studio/studio.js">
+  <link rel="modulepreload" href="/studio/three.js">
+  <link rel="modulepreload" href="/studio/GLTFLoader.js">
+  <link rel="modulepreload" href="/studio/BufferGeometryUtils.js">
+  <link rel="modulepreload" href="/studio/scene.js">
+  <script>
+    // Begin transfer before any modules execute. Listen even while the
+    // browser is still fetching the UI, so a stationary pointer is not lost.
+    const portraitBoot = (() => {
+      const inputs = new AbortController();
+      const opts = {passive:true, signal:inputs.signal};
+      const boot = {inputs, pointer:null, model:null};
+      const remember = e => {
+        if (e.isPrimary) boot.pointer = {clientX:e.clientX, clientY:e.clientY, isPrimary:true};
+      };
+      const clear = () => {boot.pointer = null};
+      window.addEventListener('pointermove', remember, opts);
+      window.addEventListener('pointerdown', remember, opts);
+      window.addEventListener('pointercancel', clear, opts);
+      document.documentElement.addEventListener('pointerleave', clear, opts);
+      window.addEventListener('blur', clear, opts);
+      // Start the decoder in parallel with the renderer, not after its imports.
+      if (window.DecompressionStream && window.Worker) {
+        boot.model = unpack().catch(() => null);
+      }
+      async function unpack() {
+        const worker = new Worker('/studio/unpack.js');
+        try {
+          return await new Promise((resolve, reject) => {
+            worker.onmessage = e => resolve(e.data);
+            worker.onerror = worker.onmessageerror = reject;
+            fetch('/studio/portrait-v1.bin', {priority:'high'})
+              .then(response => {
+                if (!response.ok) throw Error('Portrait HTTP ' + response.status);
+                const stream = response.body.pipeThrough(new DecompressionStream('gzip'));
+                return new Response(stream).arrayBuffer();
+              })
+              .then(bytes => worker.postMessage(bytes, [bytes]))
+              .catch(reject);
+          });
+        } finally {
+          worker.terminate();
+        }
+      }
+      return boot;
+    })();
+  </script>
   <link rel="icon" href="/assets/img/favicon.ico">
   <link rel="preload" href="/studio/dm.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/studio/studio.css">
@@ -28,11 +75,11 @@
     <div class="backup" aria-hidden="true"><img src="/studio/Yilin.png" alt=""></div>
     <canvas role="img" aria-label="Yilin’s Blender portrait. His eyes follow your pointer and cross when it approaches his nose. Select a sticker to explore."></canvas>
     <div class="targets" aria-label="Portrait stickers" hidden>
-      <a href="#papers" aria-label="Published papers"></a>
-      <a href="#running" aria-label="Running"></a>
-      <a href="#poker" aria-label="Texas hold’em"></a>
-      <a href="#yuwan" aria-label="Yuwan"></a>
-      <a href="#hyj" aria-label="Hyj"></a>
+      <a href="#papers" data-front="757,731,100" aria-label="Published papers"></a>
+      <a href="#running" data-front="486,324,100" aria-label="Running"></a>
+      <a href="#poker" data-front="422,741,88" aria-label="Texas hold’em"></a>
+      <a href="#yuwan" data-front="417,636,109" aria-label="Yuwan"></a>
+      <a href="#hyj" data-front="736,608,113" aria-label="Hyj"></a>
     </div>
   </div>
   <div class="border" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
