@@ -8,10 +8,37 @@ const cue=document.querySelector('.cue'),cursor=document.querySelector('.pointer
 const reduce=matchMedia('(prefers-reduced-motion: reduce)');
 const small=matchMedia('(max-width:950px), (max-aspect-ratio:11/10)');
 const canvas=document.querySelector('canvas');
-let current=-1,frame=()=>{},progress=0;
+let current=-1,frame=null,progress=0;
+
+// Before WebGL is ready, the poster uses exactly the front camera's
+// 1122 x 1402 framing. Let an early sticker click select its chapter.
+const poster = document.querySelector('.backup img');
+const targets = document.querySelector('.targets');
+function placeStickerLinks() {
+  if (frame || !poster.naturalWidth) return;
+  const box=poster.getBoundingClientRect(),origin=canvas.getBoundingClientRect();
+  const scale=box.height/1402;
+  for (const link of targets.children) {
+    const [x,y,size]=link.dataset.front.split(',').map(Number);
+    const side=Math.max(30,scale*size*1.035);
+    const left=box.left-origin.left+x*scale-side/2;
+    const top=box.top-origin.top+y*scale-side/2;
+    link.style.width=link.style.height=side+'px';
+    link.style.transform='translate3d('+left+'px,'+top+'px,0)';
+  }
+  targets.hidden=false;
+}
+poster.addEventListener('load',placeStickerLinks,{once:true});
+window.addEventListener('resize',placeStickerLinks);
+placeStickerLinks();
+
+const sceneModule = import('./scene.js');
+
 function update(){
   const step=stops[1].offsetTop;
-  progress=Math.min(last,Math.max(0,window.scrollY/step));
+  // The scroll position is already recorded by the browser. Never pair
+  // chapter text with the flat poster while the first frame is pending.
+  progress=frame ? Math.min(last,Math.max(0,window.scrollY/step)) : 0;
   const active=Math.round(progress);
   const mobile=small.matches&&innerHeight>540;
   document.body.classList.toggle('reading',active>0);
@@ -37,7 +64,7 @@ function update(){
       else a.removeAttribute('aria-current');
     }
   }
-  frame(reduce.matches?active:progress);
+  frame?.(reduce.matches?active:progress);
 }
 function go(index,instant=false){
   if(index<0||index>=sections.length)return;
@@ -71,10 +98,18 @@ window.addEventListener('blur',hide);
 if(location.hash)route();
 update();
 try{
-  const {studio}=await import('./scene.js');
-  frame=await studio(canvas,sections);
-  update();
+  const {studio}=await sceneModule;
+  frame=await studio(canvas,sections,portraitBoot);
 }catch(err){
   console.warn('Showing the portrait preview',err);
+  targets.hidden=true;
   canvas.hidden=true;
+  frame=()=>{}; // keep the text and links usable without WebGL
+}finally{
+  window.removeEventListener('resize',placeStickerLinks);
+  poster.removeEventListener('load',placeStickerLinks);
+  portraitBoot.model=null;
+  portraitBoot.inputs.abort();
+  portraitBoot.pointer=null;
+  update();
 }
