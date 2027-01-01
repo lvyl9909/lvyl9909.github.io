@@ -82,9 +82,12 @@ function lens(gl, camera) {
   };
 }
 
-export async function studio(canvas,sections) {
+export async function studio(canvas,sections,boot) {
   const gl = new T.WebGLRenderer({canvas, alpha:true, antialias:true});
-  const {scene} = await new GLTFLoader().loadAsync(new URL('Yilin.glb', import.meta.url).href);
+  const loader = new GLTFLoader();
+  const bytes = await boot.model;
+  const original = () => loader.loadAsync(new URL('Yilin.glb', import.meta.url).href);
+  const {scene} = bytes ? await loader.parseAsync(bytes, '').catch(original) : await original();
   const camera = new T.OrthographicCamera(-1,1,1,-1,.01,40);
   camera.position.z = 12;
   const render=lens(gl,camera);
@@ -295,6 +298,7 @@ export async function studio(canvas,sections) {
       eye.rotation.set(state.pitch,state.yaw,0,'YXZ');
     });
     render(scene,smoothstep(pose[8]*7.01/(small?Math.min(h*.78,w*1.22):h*.945),1.13,2.68),pose[6],pose[7]);
+    if (!canvas.classList.contains('ready')) performance.mark('portrait-ready');
     frame.classList.add('live');
     canvas.classList.add('ready');
     if(changing)schedule();
@@ -319,5 +323,6 @@ export async function studio(canvas,sections) {
   });
   canvas.addEventListener('webglcontextrestored',resize);
   resize();
+  if (boot.pointer) aim(boot.pointer);
   return index=>{target=index;schedule()};
 }
